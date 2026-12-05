@@ -60,6 +60,8 @@ class Tournament:
 
             match.winner = winner
 
+            self.recorded_matches.append(match)
+
         for json_player_one, json_player_two in json_data.match_ups.items():
             player_one = self.get_player_from_name(json_player_one)
             player_two = self.get_player_from_name(json_player_two)
